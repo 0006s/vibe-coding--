@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>时空穿梭机</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>⏳ 时空穿梭机</h1>
+      <p class="subtitle">── 穿越到未来的下一秒 ──</p>
+    </header>
+
+    <main>
+      <div class="control-panel">
+        <div class="preset-buttons">
+          <button class="preset-btn" data-seconds="5">5 秒</button>
+          <button class="preset-btn" data-seconds="30">30 秒</button>
+          <button class="preset-btn" data-seconds="60">60 秒</button>
+        </div>
+        <div class="custom-input">
+          <label for="seconds-input">自定义秒数</label>
+          <input type="number" id="seconds-input" min="1" max="9999" placeholder="输入秒数" />
+        </div>
+        <button id="travel-btn" class="travel-btn">🚀 启动时空穿梭</button>
+      </div>
+
+      <div id="status-area">
+        <div id="countdown-display" class="countdown-hidden">
+          <div id="countdown-number">--</div>
+          <div class="countdown-label">秒后抵达</div>
+        </div>
+        <div id="result-display" class="result-hidden">
+          <div class="result-icon">✦</div>
+          <div id="result-text"></div>
+        </div>
+      </div>
+
+      <div id="log-area">
+        <div class="log-header">
+          <span>📜 穿越日志</span>
+          <button id="clear-log-btn" class="clear-btn">清空</button>
+        </div>
+        <div id="log-list"></div>
+      </div>
+    </main>
+
+    <button id="close-btn" class="close-btn">✕</button>
+  </div>
+
+  <canvas id="particle-canvas"></canvas>
+  <script src="renderer.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "name": "time-travel",
+  "version": "1.0.0",
+  "description": "时空穿梭机 - 穿越到未来的桌面应用",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --config.win.sign=false"
+  },
+  "build": {
+    "appId": "com.timetravel.app",
+    "productName": "时空穿梭机",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "index.html",
+      "style.css",
+      "renderer.js"
+    ],
+    "win": {
+      "target": "portable",
+      "signAndEditExecutable": false
+    }
+  },
+  "devDependencies": {
+    "electron": "^34.0.0",
+    "electron-builder": "^25.1.8"
+  }
+}
